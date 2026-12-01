@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Интерактивные элементы страницы</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script defer src="js/main.js"></script>
+</head>
+<body>
+    <section class="task">
+        <h2>Модальное окно</h2>
+
+        <button type="button" class="btn--open">открыть модальное окно</button>
+
+        <div class="modal">
+            <div class="modal__wrapper">
+                <h2 class="modal__title">Это модельное окно</h2>
+                <button type="button" class="modal__close" aria-label="Закрыть">✕</button>
+            </div>
+        </div>
+    </section>
+
+    <section class="task">
+        <h2>Подсказки (tooltip)</h2>
+        <p>
+            Верстка сайта – это структурированное сочетание изображений, заголовков, подзаголовков, таблиц, инфографик, текста и других элементов на странице с помощью языка разметки <span class="tooltip" data-tooltip="язык разметки гипертекста">HTML</span> и языка описания внешнего вида страницы <span class="tooltip" data-tooltip="каскадные таблицы стилей">CSS</span>.
+        </p>
+    </section>
+
+    <section class="task">
+        <h2>Выпадающее меню</h2>
+
+        <div class="header">
+            <div class="header__nav menu">
+                <a href="#" class="menu__logo-link">
+                    <svg class="logo" width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="20" cy="20" r="18" stroke="currentColor" stroke-width="2"/>
+                        <ellipse cx="20" cy="20" rx="8" ry="18" stroke="currentColor" stroke-width="2"/>
+                        <line x1="2" y1="20" x2="38" y2="20" stroke="currentColor" stroke-width="2"/>
+                    </svg>
+                </a>
+
+                <button class="menu__burger burger" type="button" aria-label="Открыть меню">
+                    <span class="burger__line"></span>
+                    <span class="burger__line"></span>
+                    <span class="burger__line"></span>
+                    <span class="burger__line"></span>
+                </button>
+
+                <nav class="main-nav">
+                    <ul class="main-nav__list">
+                        <li class="main-nav__item"><a href="#" class="main-nav__link">Главная</a></li>
+                        <li class="main-nav__item"><a href="#" class="main-nav__link">Каталог</a></li>
+                        <li class="main-nav__item"><a href="#" class="main-nav__link">Контакты</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+        <div class="page-content">
+            <h3>Заголовок страницы</h3>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Atque deleniti labore repellat in a totam sunt, id unde aliquat velit et distinctio suscipit doloremque doloribus at provident. Quod, soluta aliquam!</p>
+        </div>
+    </section>
+
+    <section class="task">
+        <h2>Аккордеон</h2>
+
+        <section class="accordeon">
+            <div class="accordeon__item">
+                <h3 class="accordeon__qustion">Первый вопрос</h3>
+                <div class="accordeon__answer">
+                    Lorem ipsum dolor sit, amet consectetur adipisicing elit. Repudiandae excepturi officia eaque quisquam, laborum suscipit recusandae quas hic similique, veniam, omnis aperiam explicabo dolore ipsa eius nemo quis molestias voluptatum.
+                </div>
+            </div>
+            <div class="accordeon__item">
+                <h3 class="accordeon__qustion">Второй вопрос</h3>
+                <div class="accordeon__answer">
+                    Lorem, ipsum dolor sit amet consectetur adipisicing elit. Consequatur, eveniet.
+                </div>
+            </div>
+            <div class="accordeon__item">
+                <h3 class="accordeon__qustion">Третий вопрос</h3>
+                <div class="accordeon__answer">
+                    Lorem ipsum dolor sit amet consectetur adipisicing elit. Maiores impedit veritatis eligendi cumque illum temporibus, est corporis placeat consequuntur saepe eum maxime quidem, ullam, suscipit obcaecati voluptatibus vitae corrupti earum aperiam minima deserunt. Debitis, dolores accusantium accusamus tempora laudantium cum, et sit, molestias vel nihil incidunt fugiat ipsam temporibus magnam. Doloribus autem sunt enim doloremque odit? Laudantium a quibusdam iure.
+                </div>
+            </div>
+        </section>
+    </section>
+
+    <section class="task">
+        <h2>Табы</h2>
+
+        <section class="wrapper">
+            <div class="content">
+                <div class="tabs">
+                    <button class="tablinks tablinks-active active" data-day="day1"><span>День 1</span></button>
+                    <button class="tablinks" data-day="day2"><span>День 2</span></button>
+                    <button class="tablinks" data-day="day3"><span>День 3</span></button>
+                    <button class="tablinks" data-day="day4"><span>День 4</span></button>
+                </div>
+                
+                <div class="wrapper-tabcontent">
+                    <div id="day1" class="tabcontent tabcontent-active">
+                        <h3>День 1</h3>
+                        <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Nostrum cum aliquam iste perspiciatis veniam, impedit eius quidem delectus odio itaque iusto explicabo similique repudiandae placeat sunt ullam molestiae voluptas! Doloremque ducimus tenetur obcaecati quos corporis, iusto et incidunt ipsum quas.</p>
+                    </div>
+                    <div id="day2" class="tabcontent">
+                        <h3>День 2</h3>
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Officiis, quisquam! Neque nesciunt eveniet sint expedita quae quasi consequuntur, reprehenderit dolore. Aperiam inventore repellendus at esse exercitationem libero in, enim eveniet tempora eius vitae cum eaque!</p>
+                    </div>
+                    <div id="day3" class="tabcontent">
+                        <h3>День 3</h3>
+                        <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Pariatur consequuntur repellendus odit ad ipsa minima rerum temporibus ducimus unde ratione quas facere animi vel illo labore blanditiis nemo sunt natus at nam laborum voluptas libero, quod aliquid. Dicta, possimus, vero quo error sapiente commodi cumque voluptatem reprehenderit ipsam quae id.</p>
+                    </div>
+                    <div id="day4" class="tabcontent">
+                        <h3>День 4</h3>
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Qui reprehenderit aperiam quae iste voluptates labore et error cumque veritatis illum. Harum iure nihil ducimus deserunt commodi dolores doloribus, quam perferendis, assumenda numquam totam sint voluptatem? Facilis doloribus eos commodi officia doloremque!</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </section>
+</body>
+</html>
